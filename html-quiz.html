@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Test your HTML knowledge with an interactive HTML fundamentals quiz.">
+
+    <title>HTML Quiz | Quiz Web Application</title>
+
+    <link rel="stylesheet" href="html-quiz.css">
+    <script src="html-quiz.js" defer></script>
+     <script src="theme.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="header-content">
+
+            <h1>Quiz Web Application</h1>
+
+            <span class="subject-label">HTML QUIZ</span>
+
+        </div>
+
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Quiz Introduction -->
+        <section class="quiz-intro">
+
+            <div class="intro-content">
+
+                <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
+
+                <h2>HTML Fundamentals</h2>
+
+                <p class="intro-text">
+                    Challenge your understanding of HTML.
+                    Answer all questions and evaluate your performance.
+                </p>
+
+            </div>
+
+            <!-- Quiz Details -->
+            <div class="quiz-info">
+
+                <div>
+                    <strong>10</strong>
+                    <span>Questions</span>
+                </div>
+
+                <div>
+                    <strong>10</strong>
+                    <span>Total Marks</span>
+                </div>
+                <div>
+    <strong id="timer">10:00</strong>
+    <span>Time Remaining</span>
+</div>
+
+            </div>
+
+        </section>
+
+        <!-- Progress Section -->
+        <section class="progress-section">
+
+            <div class="progress-heading">
+
+                <span>Quiz Progress</span>
+
+                <span id="progressText">0 / 10 answered</span>
+
+            </div>
+
+            <div
+                class="progress-track"
+                role="progressbar"
+                aria-label="Quiz completion progress"
+                aria-valuemin="0"
+                aria-valuemax="10"
+                aria-valuenow="0"
+            >
+
+                <div id="progressBar" class="progress-fill"></div>
+
+            </div>
+
+        </section>
+
+        <!-- Quiz Form -->
+        <form id="quizForm">
+
+            <div id="questionsContainer"></div>
+
+            <!-- Submit Area -->
+            <div class="submit-area">
+
+                <p>
+                    Make sure you have reviewed your answers before submission.
+                </p>
+
+                <button
+                    type="submit"
+                    id="submitBtn"
+                    class="primary-btn"
+                >
+                    Submit Quiz
+                </button>
+
+            </div>
+
+        </form>
+
+        <!-- Result Section -->
+        <section
+            id="resultSection"
+            class="result-section"
+            aria-live="polite"
+            hidden
+        >
+
+            <div class="result-heading">
+
+                <p class="eyebrow">QUIZ COMPLETED</p>
+
+                <h2>Your Quiz Results</h2>
+
+                <p>
+                    Here is a detailed summary of your performance.
+                </p>
+
+            </div>
+
+            <!-- Final Score -->
+            <div class="score-card">
+
+                <span>Your Score</span>
+
+                <h3 id="score">0 / 10</h3>
+
+                <p id="percentage">0%</p>
+
+                <p id="grade"></p>
+
+            </div>
+
+            <!-- Performance Statistics -->
+            <div class="result-stats">
+
+                <div class="stat-card">
+
+                    <strong id="correct">0</strong>
+
+                    <span>Correct</span>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <strong id="incorrect">0</strong>
+
+                    <span>Incorrect</span>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <strong id="unanswered">0</strong>
+
+                    <span>Unanswered</span>
+
+                </div>
+
+            </div>
+
+            <!-- Answer Review -->
+            <div class="review-section">
+
+                <h3>Answer Review</h3>
+
+                <p class="review-description">
+                    Review your selected answers and understand the correct answers.
+                </p>
+
+                <div id="answerReview"></div>
+
+            </div>
+
+            <!-- Retake Quiz -->
+            <button
+                type="button"
+                id="retakeBtn"
+                class="primary-btn"
+            >
+                Retake Quiz
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            Quiz Web Application &copy; 2026. All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Choose a subject and test your knowledge with interactive quizzes.">
+
+    <title>Choose Your Subject | Quiz Web Application</title>
+
+    <link rel="stylesheet" href="subjects.css">
+     <script src="theme.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h2>Quiz Web Application</h2>
+    </header>
+
+    <!-- Main Section -->
+    <main class="container">
+
+        <!-- Page Heading -->
+        <section class="heading">
+
+            <p class="subtitle">EXPLORE • LEARN • TEST</p>
+
+            <h1>Choose Your Subject</h1>
+
+            <p class="description">
+                Select a subject to begin your assessment.
+                Challenge your knowledge and discover your strengths.
+            </p>
+
+        </section>
+
+        <!-- Subject Cards -->
+        <section class="subject-container">
+
+            <!-- HTML Card -->
+            <article class="subject-card">
+
+                <div class="card-top">
+                    <span class="subject-icon">01</span>
+                    <span class="subject-label">WEB STRUCTURE</span>
+                </div>
+
+                <h2>HTML</h2>
+
+                <p>
+                    Explore HTML elements, tags, forms and
+                    the fundamental structure of web pages.
+                </p>
+
+                <a href="html-quiz.html"
+                   class="quiz-btn"
+                   data-subject="HTML">
+
+                    Start HTML Quiz <span>→</span>
+
+                </a>
+
+            </article>
+
+
+            <!-- CSS Card -->
+            <article class="subject-card">
+
+                <div class="card-top">
+                    <span class="subject-icon">02</span>
+                    <span class="subject-label">WEB DESIGN</span>
+                </div>
+
+                <h2>CSS</h2>
+
+                <p>
+                    Test your knowledge of selectors, styling,
+                    layouts, animations and responsive design.
+                </p>
+
+                <a href="css-quiz.html"
+                   class="quiz-btn"
+                   data-subject="CSS">
+
+                    Start CSS Quiz <span>→</span>
+
+                </a>
+
+            </article>
+
+
+            <!-- JavaScript Card -->
+            <article class="subject-card">
+
+                <div class="card-top">
+                    <span class="subject-icon">03</span>
+                    <span class="subject-label">WEB INTERACTIVITY</span>
+                </div>
+
+                <h2>JavaScript</h2>
+
+                <p>
+                    Challenge yourself with variables, functions,
+                    conditions, events and programming concepts.
+                </p>
+
+                <a href="js-quiz.html"
+                   class="quiz-btn"
+                   data-subject="JavaScript">
+
+                    Start JavaScript Quiz <span>→</span>
+
+                </a>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>© 2026 Quiz Web Application. All Rights Reserved.</p>
+
+    </footer>
+
+    <script src="subjects.js"></script>
+
+</body>
+</html>

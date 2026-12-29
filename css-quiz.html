@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Test your CSS knowledge with our interactive CSS quiz.">
+
+    <title>CSS Quiz | Quiz Application</title>
+
+    <link rel="stylesheet" href="css-quiz.css">
+    <script src="css-quiz.js" defer></script>
+     <script src="theme.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <h1>Quiz Web Application</h1>
+            <span class="subject-label">CSS QUIZ</span>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="quiz-intro">
+
+            <div>
+                <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
+
+                <h2>CSS Fundamentals</h2>
+
+                <p class="intro-text">
+                    Answer all 10 multiple-choice questions and check your performance.
+                </p>
+            </div>
+
+            <div class="quiz-info">
+
+                <div>
+                    <strong>10</strong>
+                    <span>Questions</span>
+                </div>
+
+                <div>
+                    <strong>10</strong>
+                    <span>Total Marks</span>
+                </div>
+
+                <div>
+                    <strong id="timer">10:00</strong>
+                    <span>Time Remaining</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="progress-section">
+
+            <div class="progress-heading">
+                <span>Quiz Progress</span>
+                <span id="progressText">0 / 10 answered</span>
+            </div>
+
+            <div class="progress-track">
+                <div
+                    id="progressBar"
+                    class="progress-fill"
+                    role="progressbar"
+                    aria-label="Quiz progress"
+                    aria-valuemin="0"
+                    aria-valuemax="10"
+                    aria-valuenow="0">
+                </div>
+            </div>
+
+        </section>
+
+        <form id="quizForm">
+
+            <div id="questionsContainer"></div>
+
+            <div class="submit-area">
+
+                <p>Review your answers before submitting.</p>
+
+                <button type="submit" class="primary-btn">
+                    Submit Quiz
+                </button>
+
+            </div>
+
+        </form>
+
+        <section id="resultSection" class="result-section" hidden>
+
+            <div class="result-heading">
+                <p class="eyebrow">QUIZ COMPLETED</p>
+
+                <h2>Your Quiz Results</h2>
+
+                <p>Here is a detailed summary of your performance.</p>
+            </div>
+
+            <div class="score-card">
+
+                <span>Your Score</span>
+
+                <h3 id="score">0 / 10</h3>
+
+                <p id="percentage">0%</p>
+
+                <p id="grade"></p>
+
+            </div>
+
+            <div class="result-stats">
+
+                <div class="stat-card">
+                    <strong id="correct">0</strong>
+                    <span>Correct</span>
+                </div>
+
+                <div class="stat-card">
+                    <strong id="incorrect">0</strong>
+                    <span>Incorrect</span>
+                </div>
+
+                <div class="stat-card">
+                    <strong id="unanswered">0</strong>
+                    <span>Unanswered</span>
+                </div>
+
+            </div>
+
+            <div class="review-section">
+
+                <h3>Answer Review</h3>
+
+                <p class="review-description">
+                    Check your selected answers and learn from the explanations.
+                </p>
+
+                <div id="answerReview"></div>
+
+            </div>
+
+            <button type="button" id="retakeBtn" class="primary-btn">
+                Retake Quiz
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Quiz Web Application &copy; 2026. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
